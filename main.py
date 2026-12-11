@@ -1,4 +1,4 @@
-# made by https://github.com/xottik88
+# made by https://github.com/simdvm
 
 import requests
 from bs4 import BeautifulSoup
@@ -33,4 +33,4 @@ else:
         print("➡️", a["link"])
         print("📌", a["description"])
 
-# made by https://github.com/xottik88
+# made by https://github.com/simdvm
